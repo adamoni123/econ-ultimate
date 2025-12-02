@@ -1,0 +1,4 @@
+name: econ-ultimate
+version: '1.0-SNAPSHOT'
+main: me.adamoni.econUltimate.EconUltimate
+api-version: '1.21'
