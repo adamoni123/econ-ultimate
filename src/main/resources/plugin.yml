@@ -2,3 +2,6 @@ name: econ-ultimate
 version: '1.0-SNAPSHOT'
 main: me.adamoni.econUltimate.EconUltimate
 api-version: '1.21'
+commands:
+  jump:
+    description: launches the player in the air
